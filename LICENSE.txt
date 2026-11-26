@@ -1,0 +1,69 @@
+InventoryExchange32x
+Copyright (c) 2025 Alden Tilley
+
+========================================================================
+1. ORIGINAL WORK LICENSE (MIT LICENSE)
+========================================================================
+The MIT License below applies ONLY to original files created entirely
+from scratch by the author (including pack.mcmeta, documentation, build
+scripts, and all original textures NOT listed in Section 2). It does NOT
+grant rights to modified or derivative textures based on Faithful, which
+remain governed exclusively by Section 2.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+2. UPSTREAM ATTRIBUTION & DERIVATIVE ASSETS (FAITHFUL LICENSE)
+========================================================================
+The assets listed below are unmodified or modified textures created by
+the Faithful Team (https://faithfulpack.net) and are distributed strictly
+under the terms of the Faithful License (included verbatim in
+FAITHFUL_LICENSE.txt and available at https://faithfulpack.net/license).
+
+This is an unofficial community compatibility pack and is not affiliated
+with, maintained, or endorsed by the Faithful Team.
+
+Specific Asset Provenance:
+- Modified from "Faithful 32x" (https://faithfulpack.net):
+  * assets/inventoryexchange/textures/item/tome_of_knowledege.png
+    (modified from assets/minecraft/textures/gui/recipe_button.png)
+  * assets/inventoryexchange/textures/item/ultima_boots.png
+    (modified from assets/minecraft/textures/item/iron_boots.png)
+  * assets/inventoryexchange/textures/item/ultima_chestplate.png
+    (modified from assets/minecraft/textures/item/iron_chestplate.png)
+  * assets/inventoryexchange/textures/item/ultima_helmet.png
+    (modified from assets/minecraft/textures/item/iron_helmet.png)
+  * assets/inventoryexchange/textures/item/ultima_leggings.png
+    (modified from assets/minecraft/textures/item/iron_leggings.png)
+  * assets/inventoryexchange/textures/models/armor/ultima_layer_1.png
+    (modified from assets/minecraft/textures/models/armor/iron_layer_1.png)
+  * assets/inventoryexchange/textures/models/armor/ultima_layer_2.png
+    (modified from assets/minecraft/textures/models/armor/iron_layer_2.png)
+
+- Derived from "Faithful 32x Mods - ProjectE" (https://github.com/Faithful-Resource-Pack/Faithful-32x-Mods):
+  * assets/inventoryexchange/textures/item/ultima.png and pack.png
+    (modified from assets/projecte/textures/items/matter/dark.png)
+  * assets/inventoryexchange/textures/item/ultima_watch.png
+    (unmodified texture, renamed from assets/projecte/textures/items/rings/time_watch_off.png)
+
+All Faithful assets listed above remain bound by the terms and
+restrictions of the Faithful License, including requirements to credit
+the Faithful Team, link to https://faithfulpack.net, include an unmodified
+copy of the Faithful License, and prohibitions on paywalls, monetized
+download links, NFT/cryptocurrency use, and AI/neural network training.
